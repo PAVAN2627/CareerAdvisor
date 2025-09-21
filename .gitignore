@@ -1,0 +1,44 @@
+# Environment and Configuration Files
+config/database.php
+config/google_cloud.php
+.env
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs and Temporary Files
+*.log
+tmp/
+temp/
+logs/
+
+# Backup Files
+*.bak
+*.backup
+*.old
+
+# PHP Specific
+vendor/
+composer.lock
+
+# Database Files
+*.sql
+*.db
+*.sqlite
+
+# Cache Files
+cache/
+*.cache
